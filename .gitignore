@@ -3,6 +3,9 @@
 *.7z
 up/
 # 临时与备份文件
+.workbuddy/
+.dsh-vision-router/
+AI使用文件夹/
 *.tmp
 *.bak
 Thumbs.db
